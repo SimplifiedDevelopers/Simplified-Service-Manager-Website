@@ -8,9 +8,14 @@ const ROWS: { label: string; basic: Cell; pro: Cell }[] = [
   { label: 'Work orders, start to finish', basic: true, pro: true },
   { label: 'GPS tracking', basic: true, pro: true },
   { label: 'Customers & sites', basic: true, pro: true },
+  { label: 'Email, texting & calls', basic: true, pro: true },
+  { label: 'Marketing email, service reminders & social posts', basic: true, pro: true },
+  { label: 'Reports', basic: true, pro: true },
   { label: 'Works from any phone (PWA)', basic: true, pro: true },
   { label: 'Time clock & payroll', basic: false, pro: true },
   { label: 'Estimates', basic: false, pro: true },
+  { label: 'Invoices & online payments', basic: false, pro: true },
+  { label: 'Automatic estimate & invoice follow-ups', basic: false, pro: true },
   { label: 'Inventory', basic: false, pro: true },
   { label: 'User seats', basic: 'Set per account', pro: 'Set per account' },
 ];
@@ -45,8 +50,8 @@ export function Pricing() {
         <span className="eyebrow">Pricing</span>
         <h2 className="section-heading">Two plans, straightforward either way</h2>
         <p className="section-sub" style={{ marginBottom: '3rem' }}>
-          Every plan includes dispatch, scheduling, and work orders. Pro adds time tracking, estimates, and
-          inventory. Reach out for a quote sized to your team.
+          Every plan includes dispatch, scheduling, work orders, and the office inbox. Pro adds time tracking,
+          estimates, invoices with online payments, and inventory. Reach out for a quote sized to your team.
         </p>
 
         <div style={{ overflowX: 'auto', background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: '12px', padding: '0.5rem 0.75rem' }}>

@@ -13,7 +13,8 @@ export function Hero() {
           </h1>
           <p style={{ fontSize: '1.125rem', color: 'var(--muted)', lineHeight: 1.65, marginBottom: '2rem', maxWidth: '560px' }}>
             Schedule appointments, dispatch technicians, and follow every work order from open to close-out —
-            with photos, signatures, and time tracking captured right from the field.
+            with photos, signatures, and time tracking captured right from the field. Then send the invoice and
+            get paid online.
           </p>
           <div style={{ display: 'flex', gap: '0.875rem', flexWrap: 'wrap' }}>
             <a href={REGISTER_URL} className="btn btn-primary" style={{ padding: '0.875rem 1.75rem', fontSize: '1rem' }}>

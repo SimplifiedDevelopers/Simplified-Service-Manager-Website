@@ -17,7 +17,7 @@ const STEPS = [
   {
     step: '4',
     title: 'Track it from one dashboard',
-    body: 'Job status, technician location, logged time, and close-out photos — all live, all in one place.',
+    body: 'Job status, technician location, logged time, and close-out photos — all live, all in one place. When the job is done, invoice it and take payment online.',
   },
 ];
 

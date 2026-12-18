@@ -14,7 +14,7 @@ export function Footer() {
             Simplified Service Manager
           </a>
           <p style={{ fontSize: '13.5px', color: 'var(--muted-light)', maxWidth: '320px', lineHeight: 1.6 }}>
-            Dispatch, scheduling, and work order management for field service and installation companies.
+            Dispatch, scheduling, work orders, and invoicing for field service and installation companies.
           </p>
         </div>
 

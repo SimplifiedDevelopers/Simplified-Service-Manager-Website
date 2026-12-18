@@ -14,6 +14,21 @@ const POINTS = [
     title: 'Role-based access control',
     body: 'Technician, sales rep, dispatcher, and admin roles each see only what their job needs, with granular per-user access grants for exceptions.',
   },
+  {
+    icon: '📲',
+    title: 'Two-step sign-in',
+    body: 'Anyone on your team can add a six-digit code from their phone to their own sign-in. Repeated wrong passwords lock sign-in for fifteen minutes.',
+  },
+  {
+    icon: '🏢',
+    title: 'Office-only sign-in',
+    body: 'Hold office staff to your company\'s own internet connection, at sign-in and on every page after it. Technicians and sales reps are never restricted, because they work from wherever the job is.',
+  },
+  {
+    icon: '☁️',
+    title: 'Automatic backups',
+    body: 'Your company\'s records are backed up every week to your own Google Drive, and you can take a backup by hand whenever you like.',
+  },
 ];
 
 export function Security() {

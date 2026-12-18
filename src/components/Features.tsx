@@ -7,7 +7,7 @@ const FEATURES = [
   {
     icon: '📅',
     title: 'Calendar & scheduling',
-    body: 'Week, day, month, and year views with color-coded appointments, live search across every booking, and reminders so nothing gets missed.',
+    body: 'Week, day, month, and year views with color-coded appointments, live search across every booking, and reminders so nothing gets missed. An appointment turns into a work order without retyping the customer, site, or time.',
   },
   {
     icon: '📋',
@@ -17,7 +17,7 @@ const FEATURES = [
   {
     icon: '📍',
     title: 'GPS tracking',
-    body: 'See where your team actually is — real arrival and departure times per job, a live current-location view, and a drive-route trail for the day.',
+    body: 'See where your team actually is — real arrival and departure times per job, a live current-location view, and a drive-route trail for the day. Vans with a tracker fitted draw the whole route, even when nobody has the app open.',
   },
   {
     icon: '⏱️',
@@ -27,17 +27,37 @@ const FEATURES = [
   {
     icon: '👥',
     title: 'Customers & sites',
-    body: 'Keep every customer\'s job sites, contacts, and history in one place — searchable instantly from anywhere in the app.',
+    body: 'Keep every customer\'s job sites, contacts, and history in one place — the jobs done, the estimates and invoices raised, what they\'ve paid and what they still owe — searchable instantly from anywhere in the app.',
   },
   {
     icon: '📄',
-    title: 'Estimates',
-    body: 'Build line-item estimates and send them straight to the customer as a branded PDF, ready to approve.',
+    title: 'Estimates & invoices',
+    body: 'Quote from your own price list and email a branded estimate the customer approves from their own link. Turn it into a work order or an invoice, then take payment by card or bank transfer online. Recurring invoices and late fees are built in.',
+  },
+  {
+    icon: '💬',
+    title: 'Email, texting & calls',
+    body: 'The office mailbox, text conversations with customers, and call history with recordings and voicemails all live inside the app, next to the customers and jobs they\'re about.',
+  },
+  {
+    icon: '📣',
+    title: 'Outreach & follow-ups',
+    body: 'Automatic nudges after an estimate is sent or an invoice falls due, by email, text, or both. Marketing email campaigns, service reminders, and scheduled posts to Facebook and Instagram run from the same place.',
+  },
+  {
+    icon: '📊',
+    title: 'Reports',
+    body: 'Ready-made reports on customers, jobs, inventory, estimates, invoices, and sales, plus custom reports you build and save yourself. Print any of them or export to a spreadsheet.',
   },
   {
     icon: '📱',
     title: 'Works from any phone',
     body: 'Install it straight to a technician\'s home screen like a real app — no App Store, no separate download, still works from the truck.',
+  },
+  {
+    icon: '🔌',
+    title: 'Integrations',
+    body: 'Connect the accounts you already use: Gmail for the office mailbox, Stripe for online payments, Google Drive for backups, Facebook, Instagram, and X for posts, Simplified VoIP for calls and texts, and GPS trackers for your vans.',
   },
 ];
 
