@@ -8,7 +8,7 @@ export function Header() {
         position: 'sticky',
         top: 0,
         zIndex: 10,
-        background: 'rgba(255,255,255,0.9)',
+        background: 'rgba(238,243,251,0.9)',
         backdropFilter: 'blur(8px)',
         borderBottom: '1px solid var(--border)',
       }}

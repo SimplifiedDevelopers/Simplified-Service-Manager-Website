@@ -2,10 +2,11 @@
   --brand:       #00007c;
   --brand-dark:  #000058;
   --accent:      #2563eb;
-  --bg:          #ffffff;
-  --bg-alt:      #f8fafc;
+  /* Light-blue page ground, same values as cctvhealthmonitoring.app; cards stay white. */
+  --bg:          #eef3fb;
+  --bg-alt:      #e1e9f7;
   --surface:     #ffffff;
-  --border:      #e2e8f0;
+  --border:      #d6dfee;
   --text:        #0f172a;
   --muted:       #475569;
   --muted-light: #94a3b8;
@@ -98,7 +99,7 @@ img { max-width: 100%; display: block; }
 .btn-primary:hover { background: var(--brand-dark); }
 
 .btn-secondary {
-  background: transparent;
+  background: var(--surface);
   color: var(--text);
   border-color: var(--border);
 }

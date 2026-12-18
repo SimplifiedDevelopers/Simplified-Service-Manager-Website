@@ -4,7 +4,7 @@ import dashboardShot from '../assets/screenshots/dashboard.png';
 
 export function Hero() {
   return (
-    <section id="top" style={{ padding: '4.5rem 0 5rem' }}>
+    <section id="top" style={{ padding: '4.5rem 0 5rem', background: 'linear-gradient(180deg, #dbe6f8 0%, var(--bg) 100%)' }}>
       <div className="container hero-grid" style={{ display: 'grid', gap: '3rem', alignItems: 'center' }}>
         <div>
           <span className="eyebrow">For field service &amp; installation companies</span>

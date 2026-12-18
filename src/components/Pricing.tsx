@@ -49,7 +49,7 @@ export function Pricing() {
           inventory. Reach out for a quote sized to your team.
         </p>
 
-        <div style={{ overflowX: 'auto' }}>
+        <div style={{ overflowX: 'auto', background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: '12px', padding: '0.5rem 0.75rem' }}>
           <table style={{ width: '100%', borderCollapse: 'collapse', minWidth: '560px' }}>
             <thead>
               <tr>
